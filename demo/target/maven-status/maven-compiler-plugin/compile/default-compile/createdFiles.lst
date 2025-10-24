@@ -1,0 +1,17 @@
+com\example\server\SimpleHttpServer$5.class
+com\example\database\DatabaseManager.class
+com\example\server\SimpleHttpServer.class
+com\example\Main.class
+com\example\server\SimpleHttpServer$ErrorResponse.class
+com\example\client\JsonPlaceholderClient$3.class
+com\example\server\SimpleHttpServer$1.class
+com\example\model\Post.class
+com\example\database\UserRepository.class
+com\example\server\SimpleHttpServer$2.class
+com\example\client\JsonPlaceholderClient.class
+com\example\database\PostRepository.class
+com\example\client\JsonPlaceholderClient$2.class
+com\example\server\SimpleHttpServer$3.class
+com\example\model\User.class
+com\example\server\SimpleHttpServer$4.class
+com\example\client\JsonPlaceholderClient$1.class
